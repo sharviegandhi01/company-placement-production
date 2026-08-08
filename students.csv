@@ -1,0 +1,31 @@
+Sr_No,Percentage,Coding_Skills,Backlogs,Internships,Company
+1,98,Advanced,0,3,Google
+2,95,Advanced,0,3,Microsoft
+3,93,Advanced,0,2,Apple
+4,91,Advanced,0,2,Amazon
+5,89,Advanced,0,2,Meta
+6,87,Advanced,0,2,Netflix
+7,86,Advanced,0,1,Adobe
+8,85,Advanced,0,1,Oracle
+9,84,Intermediate,0,2,Salesforce
+10,83,Intermediate,0,2,IBM
+11,81,Intermediate,0,1,Intel
+12,80,Intermediate,0,1,Cisco
+13,79,Intermediate,0,1,NVIDIA
+14,78,Intermediate,0,1,PayPal
+15,77,Intermediate,0,1,Uber
+16,76,Intermediate,0,1,Goldman Sachs
+17,75,Intermediate,0,0,JPMorgan Chase
+18,74,Intermediate,1,1,Morgan Stanley
+19,73,Intermediate,1,1,Accenture
+20,72,Intermediate,1,0,TCS
+21,71,Basic,0,1,Infosys
+22,70,Basic,0,1,Wipro
+23,69,Basic,1,0,Cognizant
+24,68,Basic,1,0,Capgemini
+25,67,Basic,1,0,HCLTech
+26,66,Basic,2,0,Tech Mahindra
+27,65,Basic,2,0,LTI Mindtree
+28,64,Basic,2,0,Mphasis
+29,63,Basic,3,0,DXC Technology
+30,60,Basic,3,0,Hexaware
